@@ -1,0 +1,9 @@
+akshare
+pandas
+numpy
+pandas-datareader
+scikit-learn
+matplotlib
+yfinance
+xgboost
+lightgbm
